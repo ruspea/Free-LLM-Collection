@@ -223,9 +223,10 @@
 ### [Inpherio](https://inpherio.co.uk/free-models)
 
 - **API:** [https://inpherio.co.uk/v1](https://inpherio.co.uk/v1)
-- **Rate Limits:** Per-model hourly limit shown on the page (10 req/hour per chat model), 25 req and 20,000 tokens a day shared across free models, one request at a time; verified email, no card. One free account per person: no disposable inboxes; VPN, proxy and hosting sign-ups get no free models.
-- **Tip:** 只需验证邮箱，无需信用卡；模型由独立主机提供 / Verified email only, no card; models are served by independent hosts
+- **Rate Limits:** Each model's own hourly limit, shown on its page (8–15 req/hour per chat model, 20 per embedding model), 25 req and 20,000 tokens a day shared across free models, one request at a time; verified email and two-factor sign-in (2FA), no card. One free account per person and per device: no disposable inboxes; accounts created from a VPN, proxy or hosting network get no free models.
+- **Tip:** 需验证邮箱并开启两步验证（2FA），无需信用卡；通过 VPN 或云服务器注册的账号不能使用免费模型；模型由独立主机提供 / Verified email and 2FA, no card; accounts created through a VPN or cloud server get no free models; models are served by independent hosts
 - **Models:**
+  - `gemma4:e4b`
   - `granite3.3:2b`
   - `qwen3.5:0.8b`
   - `qwen3.5:2b`
